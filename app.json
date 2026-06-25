@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Parkplatz-Finder",
+    "slug": "parkplatz-finder",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "parkplatzfinder",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Dein Standort wird benötigt, um den Parkplatz deines Autos zu speichern."
+      }
+    },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Dein Standort wird benötigt, um den Parkplatz deines Autos zu speichern."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
